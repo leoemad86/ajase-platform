@@ -54,9 +54,9 @@ a.btn{flex:1;text-align:center;text-decoration:none;padding:11px;border-radius:1
 <script>
 const apps=[
 {n:"Examy Studio — اصنع امتحانك",c:"teacher",i:"📝",bg:"#5A4E78",d:"اصنع ورقة امتحان مرتبة جاهزة للطباعة A4 بدقائق: أسئلة بفروع ودرجات، بنك أسئلة، قوالب جاهزة لكل المواد.",v:"النسخة 2.3",and:"https://github.com/leoemad86/examy-updates/releases/latest/download/examy-studio.apk",ios:"https://leoemad86.github.io/examy-updates/"},
+{n:"الملزمة الاحترافية",c:"tools",i:"📚",bg:"#155e75",d:"اصنع ملزمة درس احترافية من هاتفك: قوالب مواد، رسوم ومعادلات، ومعاينة A4 كاملة قبل الطباعة.",v:"النسخة 3.5",and:"https://github.com/leoemad86/malzama/releases/latest/download/malzama.apk",ios:"https://leoemad86.github.io/malzama/"},
 {n:"صدقة أبي — القرآن الكريم",c:"quran",i:"🕌",bg:"#14532d",d:"قرآن مقروء ومسموع، مفاتيح الجنان، الصحيفة السجادية، أذكار ودعاء، وختمة مشتركة مع الأهل والأصدقاء.",v:"النسخة 3.7",and:"https://github.com/leoemad86/sadaqat-abi/releases/latest/download/sadaqat-abi.apk",ios:"https://leoemad86.github.io/sadaqat-abi/"},
-{n:"رفيق المعلم",c:"teacher",i:"🧑‍🏫",bg:"#7c2d12",d:"خطط يومية وأسبوعية وسنوية، أسئلة ومفتاح إجابة، ووسائل تعليمية، بمناهج 2026.",v:"قيد التجربة",test:1},
-{n:"الملزمة الاحترافية",c:"tools",i:"📚",bg:"#155e75",d:"اصنع ملزمة درس احترافية من هاتفك: قوالب مواد، رسوم ومعادلات، ومعاينة A4 كاملة قبل الطباعة.",v:"النسخة 3.5",and:"https://github.com/leoemad86/malzama/releases/latest/download/malzama.apk",ios:"https://leoemad86.github.io/malzama/"}];
+{n:"رفيق المعلم",c:"teacher",i:"🧑‍🏫",bg:"#7c2d12",d:"خطط يومية وأسبوعية وسنوية، أسئلة ومفتاح إجابة، ووسائل تعليمية، بمناهج 2026.",v:"قيد التجربة",test:1};
 const list=document.getElementById('list');
 function render(cat,q){
  list.innerHTML=apps.filter(a=>(cat=='all'||a.c==cat)&&a.n.includes(q)).map(a=>`
