@@ -35,7 +35,7 @@ a.btn{flex:1;text-align:center;text-decoration:none;padding:11px;border-radius:1
 </style></head><body>
 <div class="head"><div class="logo">🎓</div>
 <h1>منصة Ajase المجانية</h1>
-<div class="sub">تطبيقات مجانية للمعلم والطالب، من الهاتف مباشرة</div></div>
+<div class="sub">تطبيقات مجانية للمعلم والطالب، تعمل على الهاتف والحاسوب — التطبيقات تعمل على الحاسوب أيضاً بنفس زر «آيفون وحاسوب»</div></div>
 <div class="memorial">🌿 صدقة جارية لروح المرحوم <b>عبد الرزاق محمد سويد</b> 🌿</div>
 <div class="stats">
 <div class="stat"><b>4</b><span>تطبيقات</span></div>
@@ -64,7 +64,7 @@ function render(cat,q){
  <div style="flex:1"><h2>${a.n}<span class="badge ${a.test?'test':''}">${a.test?'قيد التجربة':'مجاني'}</span></h2>
  <p>${a.d}</p><div class="meta">${a.v}</div>
  <div class="btns">${a.test?'<a class="btn soon">قريباً إن شاء الله</a>':
- `<a class="btn and" href="${a.and}">⬇ أندرويد</a><a class="btn ios" href="${a.ios}">🍎 آيفون</a>`}</div>
+ `<a class="btn and" href="${a.and}">⬇ أندرويد</a><a class="btn ios" href="${a.ios}">🍎💻 آيفون وحاسوب</a>`}</div>
  </div></div>`).join('')||'<p style="text-align:center;color:#a9b4cc;padding:20px">لا توجد نتائج</p>';}
 let cat='all';
 document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{document.querySelectorAll('.cat').forEach(x=>x.classList.remove('on'));b.classList.add('on');cat=b.dataset.c;render(cat,document.getElementById('q').value)});
